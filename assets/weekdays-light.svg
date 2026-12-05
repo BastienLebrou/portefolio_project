@@ -22,7 +22,7 @@
 <text x="168.143" y="228" font-size="11" fill="#898781" text-anchor="middle">Mer</text>
 <path d="M 205.00 206.00 V 73.10 Q 205.00 69.10 209.00 69.10 H 225.00 Q 229.00 69.10 229.00 73.10 V 206.00 Z" fill="#2a78d6"/>
 <text x="217" y="228" font-size="11" fill="#898781" text-anchor="middle">Jeu</text>
-<path d="M 253.86 206.00 V 132.30 Q 253.86 128.30 257.86 128.30 H 273.86 Q 277.86 128.30 277.86 132.30 V 206.00 Z" fill="#2a78d6"/>
+<path d="M 253.86 206.00 V 128.60 Q 253.86 124.60 257.86 124.60 H 273.86 Q 277.86 124.60 277.86 128.60 V 206.00 Z" fill="#2a78d6"/>
 <text x="265.857" y="228" font-size="11" fill="#898781" text-anchor="middle">Ven</text>
 <path d="M 302.71 206.00 V 158.20 Q 302.71 154.20 306.71 154.20 H 322.71 Q 326.71 154.20 326.71 158.20 V 206.00 Z" fill="#2a78d6"/>
 <text x="314.714" y="228" font-size="11" fill="#898781" text-anchor="middle">Sam</text>
